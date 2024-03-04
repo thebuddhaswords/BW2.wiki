@@ -14,3 +14,68 @@ The way the DPD handles the 'iti end quote is to break down the Pali word and en
 
 The previous version of the Pali Lookup script managed to break down the word and the end quote but was inconsistent about it. I've included a copy of the code in one of the issues on github. 
 
+## Search Pages
+
+The Pages to search English and to search Pali were created using an application called Searchmaker Pro. It searches a site and generates an index. English has one index and Pali has another. Prior to creating the search indexes the pages are stripped of everything but the text. Paragraphs are retained. During the process of creating the search indexes, Searchmaker Pro requires a template which will become the search page and another (can be the same) page which will become the page displaying the search results.
+
+### Instructions for using Searchmaker Pro to crete the search indexes
+
+For English & Pali, remove ALL files from ../home except the two templates and index.htm
+
+For English and Pali, remove directories fonts, js, css, favicon, guide, images
+
+Step 1 Index whole site
+Step 2 Point to 
+
+Step 3 number of pages to index
+do not index these pages: both templates
+
+`Step 4 Window/Frame options
+	Search results appear: Same window 
+	result is clicked: Open in new window
+
+Step 5 Search Engine Settings:  
+Advanced:
+	# results yes
+	wildcard yes
+	quoted length 35
+	include quote symb no !
+	dots around yes
+	meta name = keywords yes, although there aren't any, I think
+	include meta name=rating NO
+	... all the way down
+	DC.Rights   NO
+	New window stuff -- unchanged
+	display description label NO !!  (there is no description meta tag...)
+	Display search again  NO (Search results open in a new window with links to search again)
+	  "  Close window NO
+	... leave as default down to 
+	Include WC# Doctype  YES
+	Doctype declaration <!DOCTYPE html>
+	<meta tag to description    description
+	case sensitive   NO
+	max page unlimited
+	Follow URLs in Option Value=   NO NO NO (in case any are left...)
+	index app documents .. YES to both
+	Process meta robots NO  (there isn't one, anyway)
+
+SORTING ORDER:
+	Title
+	URL
+	Description
+	Content (body text)
+
+	Description unchecked both sides.
+	quotes per page 3  (default), show count checked (default)
+
+Step 6 Templates and Styles: specify Search & Found templates
+
+Step 7: Font info: skip
+Step 8: create indexes.  (go get a cuppa)
+Step 9: View and Edit indexes (drik the cuppa, play a game)
+
+Step 10: Finished:
+DON'T DO ANYTHING, NO GAMES, NO MOVIES, UNTIL THE WINDOW SAYS "SMP successfully created..." otherwise you might get a popup saying there was a javascript error.  If this happens go back to step 8 and click GO to rebuild the indexes`
+
+When you see "successfully created the 'search... then click Create Advanced Search page: Search Description box UNCHECKED, everything else is checked.
+  
