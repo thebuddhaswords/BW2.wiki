@@ -29,11 +29,11 @@ Step 2 Point to
 Step 3 number of pages to index
 do not index these pages: both templates
 
-`Step 4 Window/Frame options
-Search results appear: Same window 
-result is clicked: Open in new window
+Step 4 Window/Frame options
+Search results appear: Same window
+Result is clicked: Open in new window
 
-Step 5 Search Engine Settings:  
+Step 5 Search Engine Settings:
 Advanced:
 no of results YES
 wildcard YES
@@ -49,7 +49,8 @@ New window stuff -- unchanged
 display description label NO !!  (there is no description meta tag...)
 Display search again  NO (Search results open in a new window with links to search again)
 "  Close window NO
-... leave as default down to 
+... leave as default down to
+
 Include WC# Doctype  YES
 Doctype declaration <!DOCTYPE html>
 <meta tag to description    description
@@ -66,16 +67,16 @@ Description
 Content (body text)
 
 Description unchecked both sides.
-quotes per page 3  (default), show count checked (default)
+
+Quotes per page 3  (default), show count checked (default)
 
 Step 6 Templates and Styles: specify Search & Found templates
-
 Step 7: Font info: skip
 Step 8: create indexes.  (go get a cuppa)
-Step 9: View and Edit indexes (drink the cuppa, play a game)
-Step 10: Finished:
+Step 9: View and Edit indexes (drink the cuppa)
+Step 10: Finished
 
-DON'T DO ANYTHING, NO GAMES, NO MOVIES, UNTIL THE WINDOW SAYS "SMP successfully created..." otherwise you might get a popup saying there was a javascript error.  If this happens go back to step 8 and click GO to rebuild the indexes`
+DON'T DO ANYTHING UNTIL THE WINDOW SAYS "SMP successfully created..." otherwise you might get a popup saying there was a javascript error.  If this happens go back to step 8 and click GO to rebuild the indexes
 
 When you see "successfully created the 'search... then click Create Advanced Search page: Search Description box UNCHECKED, everything else is checked.
   
